@@ -1,8 +1,6 @@
-
 # Semantic Cache Chatbot
 
-A CLI-based chatbot that uses a semantic cache layer to reduce unnecessary LLM calls by reusing responses to semantically similar queries.
-Built with Python, Gemini, and sentence-transformers.
+A CLI-based chatbot that uses a semantic cache layer to reduce unnecessary LLM calls by reusing responses to semantically similar queries. Built with Python, Gemini, and sentence-transformers.
 
 ---
 
@@ -10,12 +8,15 @@ Built with Python, Gemini, and sentence-transformers.
 
 ## Requirements
 
-- Python 3.9+
-- Internet connection (for Gemini API)
-- A valid Gemini API key
+* Python 3.9+
+* Internet connection (for Gemini API)
+* A valid Gemini API key
 
 Optional:
-- `query_pairs.json` is only required if running the evaluation script (`evaluate_threshold.py`)
+
+* `query_pairs.json` is only required if running the evaluation script (`evaluate_threshold.py`)
+
+---
 
 **1. Clone the repository**
 
@@ -71,7 +72,7 @@ Instead of matching queries by exact string, the cache matches by meaning using 
 2. Query is normalized (lowercased, trimmed)
 3. Query is embedded using `all-MiniLM-L6-v2`
 4. Cosine similarity is computed against all cached queries
-5. If similarity ≥ threshold and context matches, return cached response
+5. If similarity ≥ threshold, return cached response
 6. Otherwise, call Gemini and store the result
 7. Cache persists to `cache.json`
 
@@ -80,7 +81,6 @@ Each cache entry stores:
 * original query
 * response
 * embedding vector
-* context hash
 
 ---
 
@@ -141,7 +141,7 @@ The system prioritizes precision to avoid incorrect cache reuse. This reduces hi
 **Semantic similarity ≠ answer equivalence**
 Two queries may be semantically similar but still require different answers, especially for time-sensitive or context-dependent queries.
 
-**Context sensitivity**  
+**Context sensitivity**
 I implemented a lightweight context hashing approach to prevent incorrect cache reuse across different conversational contexts. However, in testing this significantly reduced valid cache hits, so the current system prioritizes semantic similarity alone. Context-aware caching is left as a potential improvement.
 
 **Cache staleness**
@@ -185,7 +185,7 @@ semantic-cache-chatbot/
 ├── gemini_client.py
 ├── evaluate_threshold.py
 ├── requirements.txt
-├── .env
+├── .env.example
 └── README.md
 ```
 
