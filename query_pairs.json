@@ -1,0 +1,2502 @@
+[
+  {
+    "query_a": "Do you offer free shipping?",
+    "query_b": "Are there any free delivery options?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Do you offer free shipping?",
+    "query_b": "Can I get delivery without paying shipping?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I exchange an item?",
+    "query_b": "Is it possible to swap a product for another size?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What are the rules for returning an item?",
+    "query_b": "How can I return a purchase?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update my shipping address after ordering?",
+    "query_b": "Can I correct the address for my purchase?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update my billing information?",
+    "query_b": "Where can I change my payment details?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is your return policy?",
+    "query_b": "Can I send back something I bought?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Do you ship internationally?",
+    "query_b": "Can you deliver outside the country?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I track my package?",
+    "query_b": "How do I see where my delivery is?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is international shipping available?",
+    "query_b": "Can I place an order from another country?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Do you ship internationally?",
+    "query_b": "Can I place an order from another country?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I track my package?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Where can I change my payment details?",
+    "query_b": "How do I update the billing method I use?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Where can I change my payment details?",
+    "query_b": "Where do I replace my saved payment information?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Do you ship internationally?",
+    "query_b": "Do you send orders overseas?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is shipping free?",
+    "query_b": "Are there any free delivery options?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I get delivery without paying shipping?",
+    "query_b": "When is shipping included for free?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I exchange an item?",
+    "query_b": "What should I do if I want a replacement item?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you deliver outside the country?",
+    "query_b": "Can I place an order from another country?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is it possible to cancel a recent purchase?",
+    "query_b": "What do I do if I want to cancel my order?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I cancel my order?",
+    "query_b": "How do I stop an order I just placed?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I contact support?",
+    "query_b": "How do I get help from your team?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I cancel my order?",
+    "query_b": "What do I do if I want to cancel my order?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do exchanges work?",
+    "query_b": "Can I trade my purchase for something else?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How long does delivery take?",
+    "query_b": "What is the estimated shipping time?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Are there any free delivery options?",
+    "query_b": "When is shipping included for free?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How long does delivery take?",
+    "query_b": "What is the normal delivery window?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the best way to reach customer service?",
+    "query_b": "How do I reach the help desk?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "When should my package arrive?",
+    "query_b": "How many days does shipping usually take?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I cancel my order?",
+    "query_b": "How can I void an order before it ships?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I send back something I bought?",
+    "query_b": "How can I return a purchase?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I get delivery without paying shipping?",
+    "query_b": "Are there any free delivery options?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update the billing method I use?",
+    "query_b": "Where do I replace my saved payment information?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I change the address on my order?",
+    "query_b": "How do I change where my order is being sent?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you deliver outside the country?",
+    "query_b": "Is international shipping available?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is shipping free?",
+    "query_b": "Can I get delivery without paying shipping?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is it possible to swap a product for another size?",
+    "query_b": "Can I trade my purchase for something else?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update my billing information?",
+    "query_b": "How do I update the billing method I use?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the estimated shipping time?",
+    "query_b": "How many days does shipping usually take?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I see where my delivery is?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I stop an order I just placed?",
+    "query_b": "How can I void an order before it ships?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I contact support?",
+    "query_b": "How do I reach the help desk?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What do I do if I want to cancel my order?",
+    "query_b": "How can I void an order before it ships?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Do you offer free shipping?",
+    "query_b": "Is shipping free?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I check my shipment status?",
+    "query_b": "How can I find my order status?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update my shipping address after ordering?",
+    "query_b": "How do I change where my order is being sent?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I change the address on my order?",
+    "query_b": "Is there a way to edit the delivery address?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I change the address on my order?",
+    "query_b": "How do I update my shipping address after ordering?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can I send back something I bought?",
+    "query_b": "What are the rules for returning an item?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I stop an order I just placed?",
+    "query_b": "Is it possible to cancel a recent purchase?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How can I contact support?",
+    "query_b": "What are your business hours?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I cancel my membership renewal?",
+    "query_b": "Can I cancel my order?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I cancel my order?",
+    "query_b": "How do I cancel my membership renewal?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How can I contact support?",
+    "query_b": "What are your business hours?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you offer student discounts?",
+    "query_b": "Do you offer free shipping?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my billing information?",
+    "query_b": "How do I update my email address?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my billing information?",
+    "query_b": "How do I update my email address?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my billing information?",
+    "query_b": "How do I update my email address?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I cancel my membership renewal?",
+    "query_b": "Can I cancel my order?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I cancel my subscription?",
+    "query_b": "What is your return policy?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my billing information?",
+    "query_b": "How do I update my email address?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How long does delivery take?",
+    "query_b": "When will I receive my refund?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you offer free shipping?",
+    "query_b": "Do you offer student discounts?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you ship internationally?",
+    "query_b": "Do you charge customs duties?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you ship internationally?",
+    "query_b": "Do you charge customs duties?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I exchange an item?",
+    "query_b": "Can I get a refund to my original payment method?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What are your business hours?",
+    "query_b": "How can I contact support?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you offer free shipping?",
+    "query_b": "Do you offer student discounts?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is your return policy?",
+    "query_b": "How do I cancel my subscription?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I cancel my order?",
+    "query_b": "How do I cancel my membership renewal?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you charge customs duties?",
+    "query_b": "Do you ship internationally?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you ship internationally?",
+    "query_b": "Do you charge customs duties?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "When will I receive my refund?",
+    "query_b": "How long does delivery take?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I exchange an item?",
+    "query_b": "Can I get a refund to my original payment method?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you ship internationally?",
+    "query_b": "Do you charge customs duties?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I exchange an item?",
+    "query_b": "Can I get a refund to my original payment method?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How can I contact support?",
+    "query_b": "What are your business hours?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I get a refund to my original payment method?",
+    "query_b": "Can I exchange an item?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is your return policy?",
+    "query_b": "How do I cancel my subscription?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my email address?",
+    "query_b": "How do I update my billing information?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I change the name on my account?",
+    "query_b": "Can I change the address on my order?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you offer free shipping?",
+    "query_b": "Do you offer student discounts?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I cancel my order?",
+    "query_b": "How do I cancel my membership renewal?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I change the address on my order?",
+    "query_b": "Can I change the name on my account?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How can I contact support?",
+    "query_b": "What are your business hours?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How long does delivery take?",
+    "query_b": "When will I receive my refund?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Where is my order?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What are your business hours?",
+    "query_b": "How can I contact support?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my billing information?",
+    "query_b": "How do I update my email address?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Do you offer free shipping?",
+    "query_b": "Do you offer student discounts?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is your return policy?",
+    "query_b": "How do I cancel my subscription?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How long does delivery take?",
+    "query_b": "When will I receive my refund?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can I change the name on my account?",
+    "query_b": "Can I change the address on my order?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is your return policy?",
+    "query_b": "How do I cancel my subscription?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my email address?",
+    "query_b": "How do I update my billing information?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the process for installing the latest version?",
+    "query_b": "How can I upgrade the application?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I upgrade the application?",
+    "query_b": "Where do I get the newest app update?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I enable two-factor authentication?",
+    "query_b": "How do I activate multi-factor authentication?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What can I do if my WiFi speed is poor?",
+    "query_b": "How can I troubleshoot sluggish internet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "My microphone is not working",
+    "query_b": "How do I fix my mic when no sound is detected?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I turn on 2FA?",
+    "query_b": "What steps are needed to set up two-step verification?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is my internet slow?",
+    "query_b": "Why is my network running so slowly?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why isn't my microphone being picked up?",
+    "query_b": "How can I troubleshoot a microphone issue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why won't my printer connect?",
+    "query_b": "Why does my computer not see the printer?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why does the application shut down right away?",
+    "query_b": "What should I do if the app crashes on launch?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "My microphone is not working",
+    "query_b": "What should I do if my computer can't hear my mic?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the way to delete cached browser files?",
+    "query_b": "What steps clear the browser cache?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What are the steps to set up the program?",
+    "query_b": "What do I need to do to get this software running?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "My microphone is not working",
+    "query_b": "How can I troubleshoot a microphone issue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is my network running so slowly?",
+    "query_b": "How can I troubleshoot sluggish internet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the way to delete cached browser files?",
+    "query_b": "How can I empty my browser cache?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update the app?",
+    "query_b": "Where do I get the newest app update?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What should I do if the printer will not connect?",
+    "query_b": "How can I fix my printer connection issue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why does the application shut down right away?",
+    "query_b": "How can I troubleshoot repeated app crashes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is my internet slow?",
+    "query_b": "How can I troubleshoot sluggish internet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is my laptop overheating?",
+    "query_b": "How can I fix a computer that gets too hot?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update the app?",
+    "query_b": "How can I upgrade the application?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I clear my browser cache?",
+    "query_b": "What steps clear the browser cache?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I fix the app when it keeps closing?",
+    "query_b": "Why does the application shut down right away?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What should I do if my computer can't hear my mic?",
+    "query_b": "How can I troubleshoot a microphone issue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I install this software?",
+    "query_b": "How can I download and install the application?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is my laptop overheating?",
+    "query_b": "Why does my notebook overheat so quickly?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why won't my printer connect?",
+    "query_b": "How do I troubleshoot a printer that is offline?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I fix my mic when no sound is detected?",
+    "query_b": "How can I troubleshoot a microphone issue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What are the steps to recover my password?",
+    "query_b": "How do I regain access if I forgot my password?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the process for installing the latest version?",
+    "query_b": "How do I move to the current version?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What are the steps to set up the program?",
+    "query_b": "How can I download and install the application?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is the app crashing?",
+    "query_b": "How can I troubleshoot repeated app crashes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I fix the app when it keeps closing?",
+    "query_b": "How can I troubleshoot repeated app crashes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is my internet slow?",
+    "query_b": "How do I fix a slow connection?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I fix my printer connection issue?",
+    "query_b": "Why does my computer not see the printer?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the process for installing the latest version?",
+    "query_b": "Where do I get the newest app update?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I activate multi-factor authentication?",
+    "query_b": "Where do I go to enable login verification?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I fix a slow connection?",
+    "query_b": "How can I troubleshoot sluggish internet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I troubleshoot a printer that is offline?",
+    "query_b": "How can I fix my printer connection issue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What do I need to do to get this software running?",
+    "query_b": "How do I complete the installation?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I reset my password?",
+    "query_b": "How can I create a new password for my account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I fix a computer that gets too hot?",
+    "query_b": "What should I do if my laptop runs very hot?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why isn't my microphone being picked up?",
+    "query_b": "What should I do if my computer can't hear my mic?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is my laptop overheating?",
+    "query_b": "What should I do if my laptop runs very hot?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I turn on 2FA?",
+    "query_b": "Where do I go to enable login verification?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the way to delete cached browser files?",
+    "query_b": "How do I remove stored site data from my browser?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I fix a slow connection?",
+    "query_b": "Why is my network running so slowly?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I fix the app when it keeps closing?",
+    "query_b": "What should I do if the app crashes on launch?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I update the app?",
+    "query_b": "How do I move to the current version?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why won't my printer connect?",
+    "query_b": "Why is my scanner not detecting documents?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I install this software?",
+    "query_b": "How do I uninstall this software?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My microphone is not working",
+    "query_b": "My speakers are too quiet",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My microphone is not working",
+    "query_b": "My speakers are too quiet",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my laptop overheating?",
+    "query_b": "Why is my screen flickering?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I clear my browser cache?",
+    "query_b": "How do I clear app data on my phone?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I uninstall this software?",
+    "query_b": "How do I install this software?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the app crashing?",
+    "query_b": "Why is the website loading slowly?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I change my username?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I clear my browser cache?",
+    "query_b": "How do I clear app data on my phone?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I reset my password?",
+    "query_b": "How do I change my username?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my laptop overheating?",
+    "query_b": "Why is my screen flickering?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update the app?",
+    "query_b": "How do I update my billing address?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I reset my password?",
+    "query_b": "How do I change my username?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My microphone is not working",
+    "query_b": "My speakers are too quiet",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My microphone is not working",
+    "query_b": "My speakers are too quiet",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My speakers are too quiet",
+    "query_b": "My microphone is not working",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my internet slow?",
+    "query_b": "Why does my laptop battery drain fast?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I change my username?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I turn off marketing emails?",
+    "query_b": "How do I enable two-factor authentication?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I turn off marketing emails?",
+    "query_b": "How do I enable two-factor authentication?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why does my laptop battery drain fast?",
+    "query_b": "Why is my internet slow?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I clear app data on my phone?",
+    "query_b": "How do I clear my browser cache?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I install this software?",
+    "query_b": "How do I uninstall this software?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my laptop overheating?",
+    "query_b": "Why is my screen flickering?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I enable two-factor authentication?",
+    "query_b": "How do I turn off marketing emails?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my screen flickering?",
+    "query_b": "Why is my laptop overheating?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I clear app data on my phone?",
+    "query_b": "How do I clear my browser cache?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the website loading slowly?",
+    "query_b": "Why is the app crashing?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I reset my password?",
+    "query_b": "How do I change my username?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my laptop overheating?",
+    "query_b": "Why is my screen flickering?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I install this software?",
+    "query_b": "How do I uninstall this software?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I change my username?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My speakers are too quiet",
+    "query_b": "My microphone is not working",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I enable two-factor authentication?",
+    "query_b": "How do I turn off marketing emails?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I change my username?",
+    "query_b": "How do I reset my password?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My speakers are too quiet",
+    "query_b": "My microphone is not working",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I enable two-factor authentication?",
+    "query_b": "How do I turn off marketing emails?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I reset my password?",
+    "query_b": "How do I change my username?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I uninstall this software?",
+    "query_b": "How do I install this software?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "My speakers are too quiet",
+    "query_b": "My microphone is not working",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I clear my browser cache?",
+    "query_b": "How do I clear app data on my phone?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my internet slow?",
+    "query_b": "Why does my laptop battery drain fast?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why won't my printer connect?",
+    "query_b": "Why is my scanner not detecting documents?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the website loading slowly?",
+    "query_b": "Why is the app crashing?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the website loading slowly?",
+    "query_b": "Why is the app crashing?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is my internet slow?",
+    "query_b": "Why does my laptop battery drain fast?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update the app?",
+    "query_b": "How do I update my billing address?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I enable two-factor authentication?",
+    "query_b": "How do I turn off marketing emails?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I update my billing address?",
+    "query_b": "How do I update the app?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the sky blue?",
+    "query_b": "What makes the sky look blue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What makes the sky look blue?",
+    "query_b": "Why does the sky appear blue?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Which planet is the biggest in the solar system?",
+    "query_b": "Can you tell me the largest planet in our solar system?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "At what temperature does water boil?",
+    "query_b": "What temperature makes water boil?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me how many continents exist?",
+    "query_b": "What is Earth's total number of continents?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who wrote Romeo and Juliet?",
+    "query_b": "Who created the play Romeo and Juliet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What causes rainbows?",
+    "query_b": "What creates a rainbow?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain photosynthesis?",
+    "query_b": "What is the process of photosynthesis?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What causes rainbows?",
+    "query_b": "How is a rainbow produced?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me who wrote Romeo and Juliet?",
+    "query_b": "Who created the play Romeo and Juliet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the capital of France?",
+    "query_b": "Can you tell me France's capital?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who created the play Romeo and Juliet?",
+    "query_b": "Who was Romeo and Juliet written by?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who wrote Romeo and Juliet?",
+    "query_b": "Who was Romeo and Juliet written by?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the boiling point of water?",
+    "query_b": "Can you tell me water's boiling point?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Which city is the capital of France?",
+    "query_b": "Can you tell me France's capital?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why do earthquakes occur?",
+    "query_b": "What leads to an earthquake?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who was the first person on the moon?",
+    "query_b": "Who was the first human to step on the moon?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the capital of France?",
+    "query_b": "What city serves as France's capital?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why do earthquakes occur?",
+    "query_b": "How are earthquakes formed?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "When does water start boiling?",
+    "query_b": "Can you tell me water's boiling point?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the number of continents on Earth?",
+    "query_b": "Can you tell me how many continents exist?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "At what temperature does water boil?",
+    "query_b": "Can you tell me water's boiling point?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me the name of the first moonwalker?",
+    "query_b": "Which astronaut reached the moon first?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who is the author of Romeo and Juliet?",
+    "query_b": "Who was Romeo and Juliet written by?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is photosynthesis?",
+    "query_b": "Can you explain photosynthesis?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me how many continents exist?",
+    "query_b": "How many continents does Earth have?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do rainbows form?",
+    "query_b": "How is a rainbow produced?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is photosynthesis?",
+    "query_b": "What is the process of photosynthesis?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me the name of the first moonwalker?",
+    "query_b": "Who was the first human to step on the moon?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who was the first person on the moon?",
+    "query_b": "Can you tell me the name of the first moonwalker?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who first walked on the moon?",
+    "query_b": "Can you tell me the name of the first moonwalker?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do earthquakes happen?",
+    "query_b": "How are earthquakes formed?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the largest planet?",
+    "query_b": "Can you tell me the largest planet in our solar system?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What causes earthquakes?",
+    "query_b": "How are earthquakes formed?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Why is the sky blue?",
+    "query_b": "How come the sky is blue during the day?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How many continents are there?",
+    "query_b": "How many continents does Earth have?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the biggest planet?",
+    "query_b": "Which world is the largest planet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What causes rainbows?",
+    "query_b": "How do rainbows form?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain photosynthesis?",
+    "query_b": "What does photosynthesis mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who was the first human to step on the moon?",
+    "query_b": "Which astronaut reached the moon first?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the biggest planet?",
+    "query_b": "Can you tell me the largest planet in our solar system?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me France's capital?",
+    "query_b": "What is the main capital city of France?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How does photosynthesis work?",
+    "query_b": "What does photosynthesis mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me France's capital?",
+    "query_b": "What city serves as France's capital?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Who is the author of Romeo and Juliet?",
+    "query_b": "Who created the play Romeo and Juliet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the number of continents on Earth?",
+    "query_b": "How many continents does Earth have?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you tell me the largest planet in our solar system?",
+    "query_b": "Which world is the largest planet?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What creates a rainbow?",
+    "query_b": "How is a rainbow produced?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How many continents are there?",
+    "query_b": "What is Earth's total number of continents?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the boiling point of water?",
+    "query_b": "When does water start boiling?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What causes rainbows?",
+    "query_b": "Why do volcanoes erupt?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the ocean salty?",
+    "query_b": "Why is the sky blue?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is photosynthesis?",
+    "query_b": "What is cellular respiration?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How many oceans are there?",
+    "query_b": "How many continents are there?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the boiling point of water?",
+    "query_b": "What is the freezing point of water?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What causes rainbows?",
+    "query_b": "Why do volcanoes erupt?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do earthquakes happen?",
+    "query_b": "How do hurricanes form?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who wrote Romeo and Juliet?",
+    "query_b": "Who painted the Mona Lisa?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How many continents are there?",
+    "query_b": "How many oceans are there?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the sky blue?",
+    "query_b": "Why is the ocean salty?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who wrote Hamlet?",
+    "query_b": "What is the capital of France?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the closest planet to the sun?",
+    "query_b": "What is the largest planet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is photosynthesis?",
+    "query_b": "What is cellular respiration?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who painted the Mona Lisa?",
+    "query_b": "Who wrote Romeo and Juliet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who painted the Mona Lisa?",
+    "query_b": "Who wrote Romeo and Juliet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the boiling point of water?",
+    "query_b": "What is the freezing point of water?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the sky blue?",
+    "query_b": "Why is the ocean salty?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the ocean salty?",
+    "query_b": "Why is the sky blue?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How many oceans are there?",
+    "query_b": "How many continents are there?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How many continents are there?",
+    "query_b": "How many oceans are there?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the capital of France?",
+    "query_b": "Who wrote Hamlet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is photosynthesis?",
+    "query_b": "What is cellular respiration?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do earthquakes happen?",
+    "query_b": "How do hurricanes form?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who wrote Romeo and Juliet?",
+    "query_b": "Who painted the Mona Lisa?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the largest planet?",
+    "query_b": "What is the closest planet to the sun?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How many continents are there?",
+    "query_b": "How many oceans are there?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who was the first person on the moon?",
+    "query_b": "Who was the first president of the United States?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do earthquakes happen?",
+    "query_b": "How do hurricanes form?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do hurricanes form?",
+    "query_b": "How do earthquakes happen?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the largest planet?",
+    "query_b": "What is the closest planet to the sun?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the largest planet?",
+    "query_b": "What is the closest planet to the sun?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why do volcanoes erupt?",
+    "query_b": "What causes rainbows?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is cellular respiration?",
+    "query_b": "What is photosynthesis?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How many oceans are there?",
+    "query_b": "How many continents are there?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the closest planet to the sun?",
+    "query_b": "What is the largest planet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who wrote Hamlet?",
+    "query_b": "What is the capital of France?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do hurricanes form?",
+    "query_b": "How do earthquakes happen?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the capital of France?",
+    "query_b": "Who wrote Hamlet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who was the first person on the moon?",
+    "query_b": "Who was the first president of the United States?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the closest planet to the sun?",
+    "query_b": "What is the largest planet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do earthquakes happen?",
+    "query_b": "How do hurricanes form?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the largest planet?",
+    "query_b": "What is the closest planet to the sun?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Why is the sky blue?",
+    "query_b": "Why is the ocean salty?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What causes rainbows?",
+    "query_b": "Why do volcanoes erupt?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the closest planet to the sun?",
+    "query_b": "What is the largest planet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is cellular respiration?",
+    "query_b": "What is photosynthesis?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the boiling point of water?",
+    "query_b": "What is the freezing point of water?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Who wrote Romeo and Juliet?",
+    "query_b": "Who painted the Mona Lisa?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is the capital of France?",
+    "query_b": "Who wrote Hamlet?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is cellular respiration?",
+    "query_b": "What is photosynthesis?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Can you explain what a 401(k) is?",
+    "query_b": "What is a 401(k) account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain index funds?",
+    "query_b": "What do index funds do?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is a 401(k)?",
+    "query_b": "What is a 401(k) account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I make a budget?",
+    "query_b": "How can I build a personal budget?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I create a savings account?",
+    "query_b": "What is the process for opening a savings account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain compound interest?",
+    "query_b": "What does compound interest mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I build a personal budget?",
+    "query_b": "How do I plan my spending with a budget?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How does a mortgage work?",
+    "query_b": "What happens in a mortgage arrangement?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What do I need to start a savings account?",
+    "query_b": "What is the process for opening a savings account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is diversification in investing?",
+    "query_b": "Can you explain diversification?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do index funds work?",
+    "query_b": "Can you explain index funds?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How does a mortgage work?",
+    "query_b": "What is the basic idea behind a mortgage?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I open a savings account?",
+    "query_b": "What do I need to start a savings account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What does compound interest mean?",
+    "query_b": "How is compound interest calculated in general?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I open a savings account?",
+    "query_b": "How can I create a savings account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain what a credit score is?",
+    "query_b": "What is meant by credit score?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How does compound interest work?",
+    "query_b": "Can you explain compound interest?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What do I need to start a savings account?",
+    "query_b": "How do I set up a new savings account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is the best way to set up a budget?",
+    "query_b": "How do I plan my spending with a budget?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I open a savings account?",
+    "query_b": "What is the process for opening a savings account?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What are the steps to create a budget?",
+    "query_b": "How do I plan my spending with a budget?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is APR?",
+    "query_b": "What does APR mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What are the steps to create a budget?",
+    "query_b": "What is the best way to set up a budget?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain what a 401(k) is?",
+    "query_b": "What does 401(k) mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is APR?",
+    "query_b": "What is the meaning of APR on a loan?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain what an ETF is?",
+    "query_b": "What is an exchange-traded fund?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is compound interest?",
+    "query_b": "Can you explain compound interest?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How does compound interest work?",
+    "query_b": "What does compound interest mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is a credit score?",
+    "query_b": "Can you explain what a credit score is?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What does APR mean?",
+    "query_b": "How would you define APR?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What are the steps to create a budget?",
+    "query_b": "How can I build a personal budget?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How would you define APR?",
+    "query_b": "What is the meaning of APR on a loan?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What does APR mean?",
+    "query_b": "What is the meaning of APR on a loan?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How does a 401(k) retirement plan work?",
+    "query_b": "What does 401(k) mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain index funds?",
+    "query_b": "How would you describe how index funds work?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain index funds?",
+    "query_b": "What is an index fund?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is diversification in investing?",
+    "query_b": "What is the idea behind diversification?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do home loans work?",
+    "query_b": "What happens in a mortgage arrangement?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain what an ETF is?",
+    "query_b": "How would you define an ETF?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is compound interest?",
+    "query_b": "How is compound interest calculated in general?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How would you describe how index funds work?",
+    "query_b": "What do index funds do?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is a 401(k)?",
+    "query_b": "What does 401(k) mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain compound interest?",
+    "query_b": "How is compound interest calculated in general?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What does diversification mean for investing?",
+    "query_b": "What is the idea behind diversification?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is compound interest?",
+    "query_b": "How does compound interest work?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How would you define a credit score?",
+    "query_b": "What is meant by credit score?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain diversification?",
+    "query_b": "How does investment diversification work?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I make a budget?",
+    "query_b": "How do I plan my spending with a budget?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you explain what a credit score is?",
+    "query_b": "What does credit score mean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is APR?",
+    "query_b": "How would you define APR?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I make a budget?",
+    "query_b": "How do I file a tax return?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a credit score?",
+    "query_b": "How do I dispute a credit card charge?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is APY?",
+    "query_b": "What is APR?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is APR?",
+    "query_b": "What is APY?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How does a mortgage work?",
+    "query_b": "How do I refinance my student loans?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I file a tax return?",
+    "query_b": "How do I make a budget?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is dollar-cost averaging?",
+    "query_b": "What is diversification in investing?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I make a budget?",
+    "query_b": "How do I file a tax return?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is APR?",
+    "query_b": "What is APY?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I dispute a credit card charge?",
+    "query_b": "What is a credit score?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is inflation?",
+    "query_b": "What is compound interest?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a 401(k)?",
+    "query_b": "What is a Roth IRA?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is compound interest?",
+    "query_b": "What is inflation?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is compound interest?",
+    "query_b": "What is inflation?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a credit score?",
+    "query_b": "How do I dispute a credit card charge?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How does a mortgage work?",
+    "query_b": "How do I refinance my student loans?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is an ETF?",
+    "query_b": "What is a mutual fund expense ratio?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do index funds work?",
+    "query_b": "How do stock options work?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I open a savings account?",
+    "query_b": "How do I close a checking account?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do index funds work?",
+    "query_b": "How do stock options work?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a 401(k)?",
+    "query_b": "What is a Roth IRA?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is compound interest?",
+    "query_b": "What is inflation?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a 401(k)?",
+    "query_b": "What is a Roth IRA?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is diversification in investing?",
+    "query_b": "What is dollar-cost averaging?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is inflation?",
+    "query_b": "What is compound interest?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is dollar-cost averaging?",
+    "query_b": "What is diversification in investing?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How does a mortgage work?",
+    "query_b": "How do I refinance my student loans?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is inflation?",
+    "query_b": "What is compound interest?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is diversification in investing?",
+    "query_b": "What is dollar-cost averaging?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is diversification in investing?",
+    "query_b": "What is dollar-cost averaging?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is an ETF?",
+    "query_b": "What is a mutual fund expense ratio?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I refinance my student loans?",
+    "query_b": "How does a mortgage work?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I close a checking account?",
+    "query_b": "How do I open a savings account?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I close a checking account?",
+    "query_b": "How do I open a savings account?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do index funds work?",
+    "query_b": "How do stock options work?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do index funds work?",
+    "query_b": "How do stock options work?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do stock options work?",
+    "query_b": "How do index funds work?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a 401(k)?",
+    "query_b": "What is a Roth IRA?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is dollar-cost averaging?",
+    "query_b": "What is diversification in investing?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a 401(k)?",
+    "query_b": "What is a Roth IRA?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do index funds work?",
+    "query_b": "How do stock options work?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is compound interest?",
+    "query_b": "What is inflation?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a credit score?",
+    "query_b": "How do I dispute a credit card charge?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is diversification in investing?",
+    "query_b": "What is dollar-cost averaging?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is a Roth IRA?",
+    "query_b": "What is a 401(k)?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is an ETF?",
+    "query_b": "What is a mutual fund expense ratio?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I open a savings account?",
+    "query_b": "How do I close a checking account?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is an ETF?",
+    "query_b": "What is a mutual fund expense ratio?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I make a budget?",
+    "query_b": "How do I file a tax return?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What is diversification in investing?",
+    "query_b": "What is dollar-cost averaging?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Which phone battery lasts the most?",
+    "query_b": "Can you recommend a phone known for long battery life?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "What kind of laptop should a student get?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this jacket waterproof?",
+    "query_b": "How waterproof is this jacket?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Should I buy noise-canceling headphones?",
+    "query_b": "Do noise-canceling headphones provide enough value?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How hard is it to clean this sofa?",
+    "query_b": "Would this couch be simple to maintain?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How hard is it to clean this sofa?",
+    "query_b": "How easy is this couch to keep clean?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is buying noise-canceling headphones a good idea?",
+    "query_b": "Do noise-canceling headphones provide enough value?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How can I pick the right running shoes?",
+    "query_b": "How do I find good shoes for running?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "Would this TV be suitable for console gaming?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What should I look for when buying running shoes?",
+    "query_b": "How can I pick the right running shoes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this jacket waterproof?",
+    "query_b": "Will this coat keep rain out?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I choose running shoes?",
+    "query_b": "How do I find good shoes for running?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Would it make sense to get headphones with noise canceling?",
+    "query_b": "Is buying noise-canceling headphones a good idea?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Would it make sense to get headphones with noise canceling?",
+    "query_b": "Do noise-canceling headphones provide enough value?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I choose running shoes?",
+    "query_b": "How can I pick the right running shoes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "Which mattress firmness works well for people who sleep on their side?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Which mattress firmness works well for people who sleep on their side?",
+    "query_b": "How firm should a mattress be for side sleeping?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Which laptop is best for a college student?",
+    "query_b": "What is a solid laptop option for school?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What size bike should I get?",
+    "query_b": "What is the right bike size for my height?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "What kind of mattress should a side sleeper choose?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "Which laptop is best for a college student?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "How firm should a mattress be for side sleeping?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What should I look for when buying running shoes?",
+    "query_b": "What matters when choosing running shoes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "How good is this TV for gaming?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "Would this television work well for video games?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I choose running shoes?",
+    "query_b": "What should I look for when buying running shoes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I choose running shoes?",
+    "query_b": "What matters when choosing running shoes?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Will this coat keep rain out?",
+    "query_b": "Is the jacket actually water resistant enough for rain?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Which mattress firmness works well for people who sleep on their side?",
+    "query_b": "What mattress feel is best for side sleepers?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How hard is it to clean this sofa?",
+    "query_b": "Is the sofa material easy to wipe down?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this a good gaming TV?",
+    "query_b": "How good is this TV for gaming?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What kind of mattress should a side sleeper choose?",
+    "query_b": "What mattress feel is best for side sleepers?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Will this coat keep rain out?",
+    "query_b": "Would this jacket work in wet weather?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Would this television work well for video games?",
+    "query_b": "How good is this TV for gaming?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What features matter when buying a backpack?",
+    "query_b": "What makes a backpack worth buying?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What should I look for when buying running shoes?",
+    "query_b": "How do I find good shoes for running?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "What mattress feel is best for side sleepers?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you recommend a good student laptop?",
+    "query_b": "Which laptop is best for a college student?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How firm should a mattress be for side sleeping?",
+    "query_b": "What mattress feel is best for side sleepers?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Would this television work well for video games?",
+    "query_b": "Would this TV be suitable for console gaming?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this jacket waterproof?",
+    "query_b": "Is the jacket actually water resistant enough for rain?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What kind of mattress should a side sleeper choose?",
+    "query_b": "How firm should a mattress be for side sleeping?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Which bike size fits me?",
+    "query_b": "How can I tell what bike size I need?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What phone has the best battery life?",
+    "query_b": "Can you recommend a phone known for long battery life?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "How do I choose a good backpack?",
+    "query_b": "How can I pick the right backpack?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this a good gaming TV?",
+    "query_b": "Would this TV be suitable for console gaming?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Can you recommend a good student laptop?",
+    "query_b": "What kind of laptop should a student get?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "Is this a good gaming TV?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What is a phone with great battery life?",
+    "query_b": "Which phone battery lasts the most?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What phone has the best battery life?",
+    "query_b": "Which phone battery lasts the most?",
+    "label": "should_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "How do I install Windows on my laptop?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Should I buy noise-canceling headphones?",
+    "query_b": "How do I pair Bluetooth headphones?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "How do I mount a TV on the wall?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I wash running shoes?",
+    "query_b": "How do I choose running shoes?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I fix a flat bike tire?",
+    "query_b": "What size bike should I get?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this jacket waterproof?",
+    "query_b": "Is this jacket warm enough for winter?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Should I buy noise-canceling headphones?",
+    "query_b": "How do I pair Bluetooth headphones?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How often should I replace a mattress?",
+    "query_b": "What mattress firmness is best for side sleepers?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this jacket waterproof?",
+    "query_b": "Is this jacket warm enough for winter?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this jacket waterproof?",
+    "query_b": "Is this jacket warm enough for winter?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "How often should I replace a mattress?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "How do I install Windows on my laptop?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "How do I mount a TV on the wall?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "How often should I replace a mattress?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "How often should I replace a mattress?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What should I look for in a backpack?",
+    "query_b": "How do I clean a backpack?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Should I buy noise-canceling headphones?",
+    "query_b": "How do I pair Bluetooth headphones?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "How often should I replace a mattress?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this couch easy to clean?",
+    "query_b": "How long does couch delivery take?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What should I look for in a backpack?",
+    "query_b": "How do I clean a backpack?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I fix a flat bike tire?",
+    "query_b": "What size bike should I get?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this couch easy to clean?",
+    "query_b": "How long does couch delivery take?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I choose running shoes?",
+    "query_b": "How do I wash running shoes?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What phone has the best battery life?",
+    "query_b": "How do I replace a phone battery?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What phone has the best battery life?",
+    "query_b": "How do I replace a phone battery?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "How do I mount a TV on the wall?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I install Windows on my laptop?",
+    "query_b": "What laptop should I buy for college?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this jacket warm enough for winter?",
+    "query_b": "Is this jacket waterproof?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I clean a backpack?",
+    "query_b": "What should I look for in a backpack?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What size bike should I get?",
+    "query_b": "How do I fix a flat bike tire?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What phone has the best battery life?",
+    "query_b": "How do I replace a phone battery?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I mount a TV on the wall?",
+    "query_b": "Is this TV good for gaming?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What size bike should I get?",
+    "query_b": "How do I fix a flat bike tire?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "How do I install Windows on my laptop?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I choose running shoes?",
+    "query_b": "How do I wash running shoes?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "How do I install Windows on my laptop?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What mattress firmness is best for side sleepers?",
+    "query_b": "How often should I replace a mattress?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What size bike should I get?",
+    "query_b": "How do I fix a flat bike tire?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this TV good for gaming?",
+    "query_b": "How do I mount a TV on the wall?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What should I look for in a backpack?",
+    "query_b": "How do I clean a backpack?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I mount a TV on the wall?",
+    "query_b": "Is this TV good for gaming?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Should I buy noise-canceling headphones?",
+    "query_b": "How do I pair Bluetooth headphones?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "How do I install Windows on my laptop?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this jacket waterproof?",
+    "query_b": "Is this jacket warm enough for winter?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Should I buy noise-canceling headphones?",
+    "query_b": "How do I pair Bluetooth headphones?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I fix a flat bike tire?",
+    "query_b": "What size bike should I get?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I fix a flat bike tire?",
+    "query_b": "What size bike should I get?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "What laptop should I buy for college?",
+    "query_b": "How do I install Windows on my laptop?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "How do I install Windows on my laptop?",
+    "query_b": "What laptop should I buy for college?",
+    "label": "should_not_hit"
+  },
+  {
+    "query_a": "Is this couch easy to clean?",
+    "query_b": "How long does couch delivery take?",
+    "label": "should_not_hit"
+  }
+]
