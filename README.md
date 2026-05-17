@@ -160,16 +160,6 @@ Token savings are estimated using a simple heuristic based on response length an
 
 ---
 
-## What I Would Improve With More Time
-
-* Larger and more realistic evaluation dataset
-* Context-aware similarity beyond simple hashing
-* Cache invalidation / TTL support
-* Top-k retrieval and re-ranking for borderline matches
-* Vector database integration if cache size grows
-
----
-
 ## AI Usage Note
 
 I used Claude for debugging and code review. I also used ChatGPT to generate a 500-pair labeled evaluation dataset used for threshold tuning. I reviewed and refined that dataset, then selected the final threshold based on my own evaluation, cost tradeoff, and error analysis.
