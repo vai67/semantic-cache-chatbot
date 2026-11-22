@@ -1,4 +1,4 @@
-# Semantic Cache Chatbot
+# Cache Pilot
 
 A CLI-based chatbot that uses a semantic cache layer to reduce unnecessary LLM calls by reusing responses to semantically similar queries. Built with Python, Gemini, and sentence-transformers.
 
